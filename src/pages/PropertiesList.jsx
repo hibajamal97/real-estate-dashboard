@@ -4,7 +4,7 @@ import FilterBar from "../components/FilterBar";
 import propertiesData from "../data/properties";
 import { useNavigate } from "react-router-dom";
 
-function Home() {
+function PropertiesList() {
   const [search, setSearch] = useState("");
   const [minBedrooms, setMinBedrooms] = useState(0);
   const [sortOrder, setSortOrder] = useState("asc");
@@ -49,6 +49,4 @@ function Home() {
   );
 }
 
-export default Home;
-
-
+export default PropertiesList;

@@ -1,70 +1,117 @@
-# Getting Started with Create React App
+# Real Estate Dashboard
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+A modern React-based real estate dashboard that allows users to browse, filter, and view detailed information about property listings. The application features interactive property cards, filtering capabilities, price charts, and an integrated map view.
 
-## Available Scripts
+## Features
 
-In the project directory, you can run:
+- **Property Listings**: Browse through a collection of real estate properties
+- **Advanced Filtering**: Filter properties by title search and minimum bedroom count
+- **Price Sorting**: Sort properties by price (ascending/descending)
+- **Interactive Property Cards**: Click on any property to view detailed information
+- **Price Charts**: Visual representation of property price trends
+- **Interactive Map**: View property locations on an interactive map
+- **Responsive Design**: Works seamlessly across desktop and mobile devices
 
-### `npm start`
+## How to Run the Project
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in your browser.
+### Prerequisites
+- Node.js (version 14 or higher)
+- npm or yarn package manager
 
-The page will reload when you make changes.\
-You may also see any lint errors in the console.
+### Installation & Setup
 
-### `npm test`
+1. **Clone the repository** (if not already done):
+   ```bash
+   git clone <repository-url>
+   cd real-estate-dashboard
+   ```
 
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
+2. **Install dependencies**:
+   ```bash
+   npm install
+   ```
 
-### `npm run build`
+3. **Start the development server**:
+   ```bash
+   npm start
+   ```
 
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
+4. **Open your browser** and navigate to `http://localhost:3000`
 
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
+### Available Scripts
 
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
+- `npm start` - Runs the app in development mode
+- `npm test` - Launches the test runner
+- `npm run build` - Builds the app for production
+- `npm run eject` - Ejects from Create React App (one-way operation)
 
-### `npm run eject`
+## Project Structure
 
-**Note: this is a one-way operation. Once you `eject`, you can't go back!**
+```
+src/
+├── components/          # Reusable UI components
+│   ├── FilterBar.jsx   # Property filtering interface
+│   ├── PriceChart.jsx  # Price visualization component
+│   ├── PropertyCard.jsx # Individual property display
+│   └── PropertyMap.jsx # Interactive map component
+├── data/
+│   └── properties.js   # Sample property data
+├── pages/              # Main application pages
+│   ├── PropertiesList.jsx # Property listing page
+│   └── PropertyDetails.jsx # Individual property details
+└── App.js              # Main application component
+```
 
-If you aren't satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
+## Technologies Used
 
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you're on your own.
+- **React 19.2.0** - Frontend framework
+- **React Router DOM** - Client-side routing
+- **Chart.js & React-ChartJS-2** - Data visualization
+- **Leaflet & React-Leaflet** - Interactive maps
+- **CSS3** - Styling and responsive design
 
-You don't have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn't feel obligated to use this feature. However we understand that this tool wouldn't be useful if you couldn't customize it when you are ready for it.
+## Development Notes
 
-## Learn More
+### Completion Time
+This project was completed in approximately **2-3 hours** of focused development time, including:
+- Initial setup and project structure
+- Component development and styling
+- Feature implementation (filtering, sorting, routing)
+- Testing and refinement
 
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
+### Satisfaction Rating: 8/10
 
-To learn React, check out the [React documentation](https://reactjs.org/).
+I'm quite satisfied with this submission. The application successfully demonstrates:
+- Clean, modular React architecture
+- Responsive design principles
+- Interactive user experience
+- Proper component separation and reusability
 
-### Code Splitting
+### Approach & Trade-offs
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/code-splitting](https://facebook.github.io/create-react-app/docs/code-splitting)
+**Approach:**
+- Started with a component-first design philosophy
+- Used functional components with React hooks for state management
+- Implemented client-side routing for seamless navigation
+- Focused on creating a clean, intuitive user interface
 
-### Analyzing the Bundle Size
+**Trade-offs Made:**
+- Used static data instead of a backend API for simplicity
+- Implemented basic filtering rather than complex search algorithms
+- Chose Chart.js over more advanced visualization libraries for faster implementation
+- Used inline styles in some components for rapid prototyping
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size](https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size)
+### Future Improvements
 
-### Making a Progressive Web App
+If given more time, I would implement:
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app](https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app)
+1. **Backend Integration**
+   - RESTful API for property data
+   - User authentication and favorites
+   - Real-time property updates
 
-### Advanced Configuration
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/advanced-configuration](https://facebook.github.io/create-react-app/docs/advanced-configuration)
-
-### Deployment
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/deployment](https://facebook.github.io/create-react-app/docs/deployment)
-
-### `npm run build` fails to minify
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
+2. **Enhanced Features**
+   - Advanced search with multiple criteria
+   - Property comparison functionality
+   - User reviews and ratings
+   - Property image galleries
